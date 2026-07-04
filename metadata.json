@@ -1,0 +1,7 @@
+{
+  "name": "Campus Credit System",
+  "description": "A web application for teachers to award credits to students for positive actions, and for students to redeem those credits for campus-related rewards. Admins can manage users and rewards.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
